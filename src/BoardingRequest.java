@@ -27,9 +27,7 @@ public class BoardingRequest {
     @Override
 
     public String toString() {
-        new java.util.Date(requestTime);
         return "ID: " + passengerID + "  |  Flight: " + flightNumber + "  |  Time: " + new java.util.Date(requestTime);
-
     }
 
 }
