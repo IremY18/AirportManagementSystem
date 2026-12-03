@@ -1,7 +1,10 @@
 public class BoardingRequest {
 
+    //It is the ID of the passenger who wants to board
     private int passengerID;
+    //It is the flight code of the passenger who wants to board 
     private String flightNumber;
+    //It is time the request was created
     private long requestTime;
 
     //Getters
@@ -24,8 +27,8 @@ public class BoardingRequest {
         this.requestTime = requestTime;
     }
 
+    //Override the toString method makes it easier to print request information
     @Override
-
     public String toString() {
         return "ID: " + passengerID + "  |  Flight: " + flightNumber + "  |  Time: " + new java.util.Date(requestTime);
     }
