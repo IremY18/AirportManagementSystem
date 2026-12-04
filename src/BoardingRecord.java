@@ -1,5 +1,7 @@
 public class BoardingRecord {
+    //It is the ID of the passenger who boarded
     private int passengerID;
+    //It is the flight code the passenger boarded
     private String flightNumber;
     private long requestTime;
 
