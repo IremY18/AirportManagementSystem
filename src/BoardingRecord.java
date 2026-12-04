@@ -6,7 +6,7 @@ public class BoardingRecord {
     //It is the time the record was created
     private long requestTime;
 
-    // Constructor
+    // Constructor (It creates a record with all of its information)
     public BoardingRecord(int passengerID, String flightNumber, long requestTime) {
         this.passengerID = passengerID;
         this.flightNumber = flightNumber;
