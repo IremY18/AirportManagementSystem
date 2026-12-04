@@ -13,7 +13,7 @@ public class BoardingRecord {
         this.requestTime = requestTime;
     }
 
-    // Getters
+    // Getters (The fields are private. Due to these methods, other classes read them)
     public int getPassengerID() {
         return passengerID;
     }
