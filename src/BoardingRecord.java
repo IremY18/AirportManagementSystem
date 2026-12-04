@@ -3,6 +3,7 @@ public class BoardingRecord {
     private int passengerID;
     //It is the flight code the passenger boarded
     private String flightNumber;
+    //It is the time the record was created
     private long requestTime;
 
     // Constructor
