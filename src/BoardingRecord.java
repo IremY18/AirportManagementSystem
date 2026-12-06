@@ -6,14 +6,14 @@ public class BoardingRecord {
     //It is the time the record was created
     private long requestTime;
 
-    // Constructor (It creates a record with all of its information)
+    //Constructor (It creates a record with all of its information)
     public BoardingRecord(int passengerID, String flightNumber, long requestTime) {
         this.passengerID = passengerID;
         this.flightNumber = flightNumber;
         this.requestTime = requestTime;
     }
 
-    // Getters (The fields are private. Due to these methods, other classes read them)
+    //Getters (The fields are private. Due to these methods, other classes read them)
     public int getPassengerID() {
         return passengerID;
     }
@@ -27,7 +27,7 @@ public class BoardingRecord {
     }
 
     @Override
-    // toString method
+    //Override toString method to makes it easier to print record information
     public String toString() {
         return "ID: " + passengerID + "  |  Flight: " + flightNumber + "  |  Time: " + new java.util.Date(requestTime);
     }
