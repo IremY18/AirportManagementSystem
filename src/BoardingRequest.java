@@ -7,7 +7,7 @@ public class BoardingRequest {
     //It is time the request was created
     private long requestTime;
 
-    //Getters
+    //Getters (The fields are private. Due to these methods, other classes read them.)
     public int getPassengerID() {
         return passengerID;
     }
@@ -20,7 +20,7 @@ public class BoardingRequest {
         return requestTime;
     }
 
-    //Constructor
+    //Constructor (It creates a record with all of its information.)
     public BoardingRequest(int passengerID, String flightNumber, long requestTime) {
         this.passengerID = passengerID;
         this.flightNumber = flightNumber;
