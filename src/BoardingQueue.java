@@ -17,7 +17,7 @@ public class BoardingQueue {
     //Size of the queue
     private int size;
 
-    //Creates an empty queue
+    //It creates an empty queue
     public BoardingQueue() {
         front = rear = null;
         size = 0;
@@ -57,7 +57,7 @@ public class BoardingQueue {
         return removed;
     }
 
-    //Return the number of requests in the queue
+    //It returns the number of requests in the queue
     public int size() {
         return size;
     }
