@@ -20,11 +20,13 @@ public class AirportSystem {
         System.out.println("Added passenger: " + passenger);
     }
 
+    //It adds a boarding request to the end of the queue
     public void addBoardingRequest(BoardingRequest request) {
         boardingQueue.enqueue(request);
         System.out.println("Added request: " + request);
     }
 
+    //It pushes a boarding record onto the top of the stack
     public void addBoardingRecord(BoardingRecord record) {
         boardingStack.push(record);
         System.out.println("Added record: " + record);
