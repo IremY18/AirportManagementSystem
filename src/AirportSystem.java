@@ -1,6 +1,8 @@
 public class AirportSystem {
 
+    //It stores all registered passengers
     private PassengerList passengerList;
+    //
     private BoardingQueue boardingQueue;
     private BoardingStack boardingStack;
 
