@@ -2,8 +2,9 @@ public class AirportSystem {
 
     //It stores all registered passengers
     private PassengerList passengerList;
-    //
+    //It is the waiting boarding requests 
     private BoardingQueue boardingQueue;
+    //It is the history of completed boardings
     private BoardingStack boardingStack;
 
     public AirportSystem() {
