@@ -7,12 +7,14 @@ public class AirportSystem {
     //It is the history of completed boardings
     private BoardingStack boardingStack;
 
+    //It creates an airport system with empty data structures
     public AirportSystem() {
         this.passengerList = new PassengerList();
         this.boardingQueue = new BoardingQueue();
         this.boardingStack = new BoardingStack();
     }
 
+    //It adds a passenger to the end of the passenger list
     public void addPassenger(Passenger passenger) {
         passengerList.addPassenger(passenger);
         System.out.println("Added passenger: " + passenger);
