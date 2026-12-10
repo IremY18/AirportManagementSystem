@@ -1,3 +1,8 @@
+/**
+ * Your Name:        İrem Yılmaz
+ * Your Student ID:  240444011
+ */
+
 public class BoardingRequest {
 
     //It is the ID of the passenger who wants to board
