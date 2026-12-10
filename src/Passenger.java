@@ -37,8 +37,7 @@ public class Passenger {
         this.boardingGroup = boardingGroup;
     }
 
-    //Overriding the toString method makes it easier to print passenger information
-
+    //Override the toString method makes it easier to print passenger information
     @Override
 
     public String toString() {

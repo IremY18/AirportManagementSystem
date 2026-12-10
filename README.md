@@ -10,4 +10,4 @@ data structures (no java.util collections).
 - [x] Task 1: Passenger management (singly linked list)
 - [x] Task 2: Boarding queue
 - [x] Task 3: Boarding history (stack)
-- [ ] Task 4: Integration and sorting
+- [x] Task 4: Integration and sorting
