@@ -1,3 +1,8 @@
+/**
+ * Your Name:        İrem Yılmaz
+ * Your Student ID:  240444011
+ */
+
 public class BoardingStack {
     private class RecordNode {
         //The data carried by the node
