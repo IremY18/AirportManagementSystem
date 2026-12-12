@@ -1,3 +1,8 @@
+/**
+ * Your Name:        İrem Yılmaz
+ * Your Student ID:  240444011
+ */
+
 public class Passenger {
 
     private int passengerID;
