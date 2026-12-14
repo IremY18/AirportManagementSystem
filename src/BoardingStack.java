@@ -1,4 +1,6 @@
 public class BoardingStack {
+
+    //it is private because only the stack itself should be able to create and link nodes
     private class RecordNode {
         //The data carried by the node
         BoardingRecord record;
@@ -82,7 +84,7 @@ public class BoardingStack {
         return size;
     }
 
-    //It returns true if the stack has ne elements
+    //It returns true if the stack has no elements
     public boolean isEmpty() {
         return top == null;
     }

@@ -25,7 +25,8 @@ public class AirportSystem {
         System.out.println("Added passenger: " + passenger);
     }
 
-    //IT adds a boarding request to the end of the queue
+    //It adds a boarding request to the end of the queue
+
     public void addBoardingRequest(BoardingRequest request) {
         boardingQueue.enqueue(request);
         System.out.println("Added request: " + request);
