@@ -1,3 +1,8 @@
+/**
+ * Your Name:        İrem Yılmaz
+ * Your Student ID:  240444011
+ */
+
 public class BoardingStack {
 
     //it is private because only the stack itself should be able to create and link nodes

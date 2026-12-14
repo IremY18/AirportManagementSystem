@@ -1,3 +1,8 @@
+/**
+ * Your Name:        İrem Yılmaz
+ * Your Student ID:  240444011
+ */
+
 //It is a class that works with FIFO principle
 public class BoardingQueue {
     private class RequestNode {
